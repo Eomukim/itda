@@ -1,0 +1,58 @@
+# 잇다 (ITDA) — 한국어 끝말잇기 웹 게임
+# https://itda-play.pages.dev
+# 검색엔진과 AI 검색(ChatGPT·Perplexity·Claude·Gemini 등)이 게임 소개와 규칙을 읽을 수 있도록 연다.
+# 계정·메일·실험실 API(/api/)만 제외한다.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# 검색엔진
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+
+User-agent: Daumoa
+Allow: /
+Disallow: /api/
+
+# AI 검색·답변 엔진
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://itda-play.pages.dev/sitemap.xml
