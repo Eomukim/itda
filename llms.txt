@@ -98,8 +98,8 @@
 
 ## 링크
 
-- [잇다 소개·규칙·FAQ](https://itda-play.pages.dev/about.html)
-- [개인정보처리방침](https://itda-play.pages.dev/privacy.html)
+- [잇다 소개·규칙·FAQ](https://itda-play.pages.dev/about)
+- [개인정보처리방침](https://itda-play.pages.dev/privacy)
 - [robots.txt](https://itda-play.pages.dev/robots.txt)
 - [sitemap.xml](https://itda-play.pages.dev/sitemap.xml)
 - [소스 코드 (GitHub)](https://github.com/Eomukim/itda)

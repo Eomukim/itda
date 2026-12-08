@@ -6,7 +6,7 @@
 - 라이브: **https://itda-play.pages.dev** (Cloudflare Pages, `main` 푸시하면 자동 배포)
 - 이전 주소: https://itda-play.onrender.com (같은 저장소의 Render Static Site — 계정 기능은 Pages 에만 있다)
 - 저장소: https://github.com/Eomukim/itda
-- 소개 페이지: **https://itda-play.pages.dev/about.html** (특징·규칙·FAQ)
+- 소개 페이지: **https://itda-play.pages.dev/about** (특징·규칙·FAQ)
 - 검색·AI 노출: [`robots.txt`](robots.txt) · [`sitemap.xml`](sitemap.xml) · [`llms.txt`](llms.txt) · [`og-image.png`](og-image.png)(1200×630)
 - 검색어: 끝말잇기 · 끝말잇기 게임 · 한국어 끝말잇기 · 온라인 끝말잇기 · 두음법칙 · 무료 웹 게임 · 잇다(ITDA)
 
@@ -347,7 +347,7 @@ W면 그 글자로 먼저 두는 쪽(Lv.4)이 완전한 수로 이기고, 후공
 | 파일 | 역할 |
 | --- | --- |
 | `robots.txt` | `User-agent: *` 와 Googlebot·Bingbot·Yeti·Daumoa·GPTBot·OAI-SearchBot·ChatGPT-User·ClaudeBot·PerplexityBot 허용, `/api/` 만 제외, sitemap 위치 표기 |
-| `sitemap.xml` | `/`, `/about.html`, `/privacy.html` 세 주소 |
+| `sitemap.xml` | `/`, `/about`, `/privacy` 세 주소 — Cloudflare Pages 가 `/about.html` → `/about` 으로 308 리다이렉트하므로 최종 주소로 적는다 |
 | `llms.txt` | AI 모델이 읽는 서비스 개요·특징·난이도·규칙·FAQ·공식 주소·인용 문구 |
 | `about.html` | 정적 소개 페이지 — H1·H2, 난이도 표, 규칙, FAQ 10문항(화면에 그대로 보이는 FAQ + `FAQPage` JSON-LD), 게임으로 가는 CTA |
 | `og-image.png` | 1200×630 공유 카드(크림 우드 타일 톤). `og:image` · `twitter:image` 에 연결 |
